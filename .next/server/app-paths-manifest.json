@@ -1,0 +1,12 @@
+{
+  "/api/trpc/[trpc]/route": "app/api/trpc/[trpc]/route.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/schedule/page": "app/schedule/page.js",
+  "/kiosk/page": "app/kiosk/page.js",
+  "/trainer/schedule/page": "app/trainer/schedule/page.js",
+  "/plans/page": "app/plans/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/waitlist/page": "app/waitlist/page.js",
+  "/notifications/page": "app/notifications/page.js"
+}
